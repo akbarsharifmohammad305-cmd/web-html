@@ -1,0 +1,67 @@
+/* Main Page */
+body {
+    font-family: Arial;
+    margin: 0;
+    text-align: center;
+    background-color: lightblue;
+}
+
+/* Heading */
+h1 {
+    background-color: navy;
+    color: white;
+    padding: 20px;
+    margin: 0;
+}
+
+/* Menu */
+.menu {
+    background-color: black;
+    padding: 15px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+/* Banner */
+.banner {
+    background-color: skyblue;
+    padding: 40px;
+}
+
+/* Tourist Places */
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* Cards */
+.card {
+    background-color: white;
+    width: 200px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.card img {
+    width: 100%;
+    height: 130px;
+}
+
+/* Contact */
+#contact {
+    background-color: white;
+    padding: 20px;
+}
+
+/* Footer */
+footer {
+    background-color: navy;
+    color: white;
+    padding: 10px;
+}
